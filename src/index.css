@@ -1,0 +1,55 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --cream: #FFF8F0;
+  --cream-alt: #FEF7EE;
+  --pastel-yellow: #FDE68A;
+  --pastel-yellow-light: #FEF9C3;
+  --pastel-blue: #93C5FD;
+  --pastel-blue-light: #DBEAFE;
+  --lavender: #C4B5FD;
+  --lavender-light: #EDE9FE;
+  --rose: #FDA4AF;
+  --rose-light: #FFE4E6;
+  --text-primary: #1E1B2E;
+  --text-secondary: #7C7A9A;
+  --text-muted: #A8A5C0;
+  --card-bg: #FFFFFF;
+  --shadow-xs: 0 1px 3px rgba(30, 27, 46, 0.04);
+  --shadow-sm: 0 2px 8px rgba(30, 27, 46, 0.06);
+  --shadow-md: 0 4px 20px rgba(30, 27, 46, 0.08);
+  --shadow-lg: 0 8px 40px rgba(30, 27, 46, 0.1);
+  --radius-sm: 12px;
+  --radius-md: 16px;
+  --radius-lg: 20px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: var(--cream);
+  color: var(--text-primary);
+  line-height: 1.6;
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+#root {
+  max-width: 500px;
+  margin: 0 auto;
+  min-height: 100vh;
+  min-height: 100dvh;
+  position: relative;
+}
